@@ -5,8 +5,10 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Windows.Forms;
+using FolderManager.Stores;
+using FolderManager.Managers;
 
-namespace FolderManager;
+namespace FolderManager.Forms;
 
 public partial class MainForm : Form
 {

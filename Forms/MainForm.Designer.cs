@@ -2,7 +2,7 @@ using System.Drawing;
 using System.Windows.Forms;
 using System;
 
-namespace FolderManager;
+namespace FolderManager.Forms;
 
 partial class MainForm
 {

@@ -4,7 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Text.Json;
 
-namespace FolderManager;
+namespace FolderManager.Stores;
 
 /// <summary>
 /// Handles saving and loading app executable paths from apps.json.

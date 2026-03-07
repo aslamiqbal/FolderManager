@@ -1,6 +1,8 @@
 using System;
 using System.Windows.Forms;
 
+using FolderManager.Forms;
+
 namespace FolderManager;
 
 static class Program

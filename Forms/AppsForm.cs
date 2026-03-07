@@ -4,8 +4,9 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Windows.Forms;
+using FolderManager.Stores;
 
-namespace FolderManager;
+namespace FolderManager.Forms;
 
 /// <summary>
 /// Dialog for managing the apps in apps.json.

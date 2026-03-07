@@ -2,7 +2,7 @@ using System;
 using System.IO;
 using Microsoft.Win32;
 
-namespace FolderManager;
+namespace FolderManager.Managers;
 
 /// <summary>
 /// Helper class for managing Windows Registry Run on Startup.
